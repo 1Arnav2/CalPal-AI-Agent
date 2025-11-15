@@ -1,0 +1,32 @@
+This file tells Git which files to NEVER upload.
+
+1. Google OAuth Client Secret
+
+This file lets anyone impersonate your application.
+
+credentials1.json
+
+2. Google User Token
+
+This file gives direct access to YOUR calendar.
+
+EXTREMELY SENSITIVE!
+
+token.json
+
+3. Gemini API Key
+
+This file lets people use your API quota.
+
+gemini_api.key
+
+4. Python Virtual Environment
+
+This folder is huge and specific to your machine.
+
+.venv/
+
+5. General Python cache files
+
+pycache/
+*.pyc
